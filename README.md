@@ -1,16 +1,15 @@
-## Hi there 👋
+# Anshul Patil
 
-<!--
-**7AnshulP/7AnshulP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Electronics Engineering (VLSI Design & Technology) · VIT · Class of 2028
 
-Here are some ideas to get you started:
+I’m interested in digital design and verification. My projects explore how to detect faults in memory, spot physical design problems early and monitor hardware in operation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected team projects
+
+| Project | Engineering question |
+| --- | --- |
+| [APB SRAM controller](https://github.com/7AnshulP/engineering-portfolio#apb-sram-controller) | How can a controller detect faulty words and redirect accesses to spares? |
+| [VeriTriage](https://github.com/7AnshulP/engineering-portfolio#veritriage) | Which physical design checks should engineers investigate first? |
+| [FPGA telemetry](https://github.com/7AnshulP/engineering-portfolio#fpga-telemetry) | How can a dashboard trace a health score back to device readings? |
+
+[Explore all eight projects](https://github.com/7AnshulP/engineering-portfolio) · [VeriTriage team repository](https://github.com/thetushardudeja1/VeriTriage)
